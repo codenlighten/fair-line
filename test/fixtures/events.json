@@ -1,0 +1,78 @@
+[
+  {
+    "id": "evt_invented_0001",
+    "sport_key": "basketball_example",
+    "sport_title": "Example League",
+    "commence_time": "2030-01-15T00:30:00Z",
+    "home_team": "Harbor City Gulls",
+    "away_team": "Ridgeview Owls",
+    "bookmakers": [
+      {
+        "key": "book_a",
+        "title": "Book A",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Ridgeview Owls", "price": 2.6 }, { "name": "Harbor City Gulls", "price": 1.53 } ] },
+          { "key": "spreads", "outcomes": [ { "name": "Ridgeview Owls", "price": 1.91, "point": 4.5 }, { "name": "Harbor City Gulls", "price": 1.91, "point": -4.5 } ] },
+          { "key": "totals", "outcomes": [ { "name": "Over", "price": 1.87, "point": 221.5 }, { "name": "Under", "price": 1.95, "point": 221.5 } ] }
+        ]
+      },
+      {
+        "key": "book_b",
+        "title": "Book B",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Ridgeview Owls", "price": 2.7 }, { "name": "Harbor City Gulls", "price": 1.5 } ] },
+          { "key": "spreads", "outcomes": [ { "name": "Ridgeview Owls", "price": 1.95, "point": 4.5 }, { "name": "Harbor City Gulls", "price": 1.87, "point": -4.5 } ] },
+          { "key": "totals", "outcomes": [ { "name": "Over", "price": 1.91, "point": 221.5 }, { "name": "Under", "price": 1.91, "point": 221.5 } ] }
+        ]
+      },
+      {
+        "key": "book_c",
+        "title": "Book C",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Ridgeview Owls", "price": 2.55 }, { "name": "Harbor City Gulls", "price": 1.55 } ] },
+          { "key": "spreads", "outcomes": [ { "name": "Ridgeview Owls", "price": 1.83, "point": 5 }, { "name": "Harbor City Gulls", "price": 2.0, "point": -5 } ] },
+          { "key": "totals", "outcomes": [ { "name": "Over", "price": 1.89, "point": 221.5 }, { "name": "Under", "price": 1.93, "point": 221.5 } ] }
+        ]
+      },
+      {
+        "key": "book_d",
+        "title": "Book D",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Ridgeview Owls", "price": 2.7 }, { "name": "Harbor City Gulls", "price": 1.48 } ] },
+          { "key": "spreads", "outcomes": [ { "name": "Ridgeview Owls", "price": 1.9, "point": 4.5 }, { "name": "Harbor City Gulls", "price": 1.92, "point": -4.5 } ] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_invented_0002",
+    "sport_key": "soccer_example",
+    "sport_title": "Example Football League",
+    "commence_time": "2030-01-14T15:00:00Z",
+    "home_team": "Millbrook Rovers",
+    "away_team": "Eastgate Athletic",
+    "bookmakers": [
+      {
+        "key": "book_a",
+        "title": "Book A",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Millbrook Rovers", "price": 2.1 }, { "name": "Eastgate Athletic", "price": 3.6 }, { "name": "Draw", "price": 3.4 } ] }
+        ]
+      },
+      {
+        "key": "book_b",
+        "title": "Book B",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Millbrook Rovers", "price": 2.15 }, { "name": "Eastgate Athletic", "price": 3.5 }, { "name": "Draw", "price": 3.3 } ] }
+        ]
+      },
+      {
+        "key": "book_e",
+        "title": "Book E",
+        "markets": [
+          { "key": "h2h", "outcomes": [ { "name": "Millbrook Rovers", "price": 2.05 }, { "name": "Eastgate Athletic", "price": 1.0 }, { "name": "Draw", "price": 3.4 } ] }
+        ]
+      }
+    ]
+  }
+]
